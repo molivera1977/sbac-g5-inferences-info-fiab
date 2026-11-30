@@ -1,7 +1,7 @@
 /* Grade 5 Reading Practice: Make and Support Inferences, Informational Texts.
    BUILT by tools/build_data.py from drafts/*.md. Do not edit by hand: change the draft, then run
    python3 tools/build_data.py (and python3 tools/check_drafts.py).
-   drafts fingerprint: 1fe37ec2454d */
+   drafts fingerprint: ff34a11600cc */
 window.SETS = {
  "W": {
   "passages": [
@@ -200,7 +200,7 @@ window.SETS = {
       "why": "Yes! A big part of the passage tells about the mystery of the moving rocks."
      },
      {
-      "t": "The team brought 15 rocks to the playa.",
+      "t": "In 2011, a team brought 15 rocks to the playa.",
       "why": "That is one detail. A main idea tells about a big part of the passage."
      },
      {
@@ -244,7 +244,7 @@ window.SETS = {
        "why": "The passage never says this. The rocks slide slowly, just a few inches each second."
       },
       {
-       "t": "They will stay in the same places forever.",
+       "t": "They will never move from their places again.",
        "why": "The passage says the rocks could move next winter or years from now."
       }
      ],
@@ -254,8 +254,8 @@ window.SETS = {
      "q": "Which detail from the passage **best** supports the inference in part A?",
      "choices": [
       {
-       "t": "Scientists have studied the rocks since the 1940s.",
-       "why": "This tells how long people have studied the rocks. It does not show what the rocks will do next."
+       "t": "For the first time, people saw the sailing stones in motion.",
+       "why": "This tells about the day people first saw the rocks move. It does not show how often the rocks will move."
       },
       {
        "t": "In one day, more than 60 rocks moved.",
@@ -398,16 +398,16 @@ window.SETS = {
        "why": "Yes! Drenched means soaking wet, and shivering is what a cold body does. Part B is your Detail. It proves your Part A answer."
       },
       {
-       "t": "\"She was only about three weeks old, so she couldn't fly yet.\"",
-       "why": "This tells how old the owlet was. It does not show that she was wet and cold."
+       "t": "On a blustery morning in March, a woman was walking her dog in Northern California.",
+       "why": "This tells who was walking by with a dog. It does not show how the owlet felt about the dog."
       },
       {
-       "t": "By May, the owlet had traded most of her fluffy down for sleek brown flight feathers.",
-       "why": "This tells how the owlet looked in May. It does not show how she was when she was found."
+       "t": "The hospital had an adult great horned owl that could not survive in the wild because of an old wing injury.",
+       "why": "This tells about another owl at the hospital. It does not show that the owlet was hurt."
       },
       {
-       "t": "\"In a year or two, she may raise owlets of her own,\" Dr. Lee said.",
-       "why": "This is about the future. It does not show how the owlet was when she was found."
+       "t": "Soon the owlet was snatching them with her sharp talons.",
+       "why": "This tells about the owlet months later, when she learned to hunt. It does not show how she was when she was found."
       }
      ],
      "answer": 0
@@ -424,15 +424,15 @@ window.SETS = {
      "q": "Which of these conclusions about the future of great horned owls is supported by the passage?",
      "choices": [
       {
-       "t": "They will soon disappear from these woods forever.",
-       "why": "The passage never says this. It says more than five million great horned owls live in the wild."
+       "t": "They will go hungry in the forest.",
+       "why": "The passage never says this. The owlet learned to catch mice with her own talons, so she can find her own food."
       },
       {
        "t": "They will all need to live at wildlife hospitals.",
        "why": "The passage never says this. The hospital's goal is to set owls free."
       },
       {
-       "t": "Owls set free will help keep owls in these woods.",
+       "t": "They will live in these woods for years to come.",
        "why": "Yes! Each owl set free can raise owlets, so owls keep living in the woods. Answer first. Then find the proof."
       },
       {
@@ -515,7 +515,7 @@ window.SETS = {
       "why": "This is too big. The passage is about Double Dutch, not every kind of jump rope game."
      },
      {
-      "t": "In the speed event, judges count only the jumper's left foot.",
+      "t": "Jada's team practices three days a week.",
       "why": "That is one detail. A main idea tells about a big part of the passage."
      }
     ],
@@ -532,10 +532,6 @@ window.SETS = {
     "layout": "list",
     "hint": "You need two sentences. Each one must prove the idea by itself.",
     "pieces": [
-     {
-      "t": "When the two minutes ended, Jada stepped out of the ropes.",
-      "why": "This tells what Jada did when the time was up. It does not prove she is proud."
-     },
      {
       "t": "She grinned and pumped her fist in the air.",
       "why": "Yes! Grinning and pumping her fist are clues that Jada is proud."
@@ -555,11 +551,15 @@ window.SETS = {
      {
       "t": "Then the team lined up for the Fusion event.",
       "why": "This tells what the team did next. It does not prove Jada is proud."
+     },
+     {
+      "t": "At the end of the day, Jada's team took home a third-place trophy.",
+      "why": "This tells what the whole team won at the end of the day. It does not prove how Jada feels about her speed event."
      }
     ],
     "answer": [
-     1,
-     2
+     0,
+     1
     ]
    },
    {
@@ -602,23 +602,23 @@ window.SETS = {
     "hint": "A summary tells the most important parts. Leave out small details.",
     "choices": [
      {
-      "t": "In the speed event, judges count how many times the jumper's left foot hits the floor in two minutes.",
-      "why": "Yes! The passage tells about three events. The summary tells about only two, so the speed event is the key detail that is missing."
+      "t": "Two turners swing the ropes in opposite directions, like the beaters of an eggbeater.",
+      "why": "This is a small detail about how the ropes move. A summary leaves out small details."
+     },
+     {
+      "t": "Back then, the city was called New Amsterdam.",
+      "why": "This is a small detail about the city's old name. A summary leaves out small details."
      },
      {
       "t": "Every December since 1992, a big tournament called the Holiday Classic has been held in New York City.",
       "why": "The summary already tells about the Holiday Classic. This detail is not missing."
      },
      {
-      "t": "Two turners swing the ropes in opposite directions, like the beaters of an eggbeater.",
-      "why": "This is a small detail about how the ropes move. A summary leaves out small details."
-     },
-     {
-      "t": "When the two minutes ended, Jada stepped out of the ropes.",
-      "why": "This is a small detail about one moment. A summary leaves out small details."
+      "t": "In the speed event, judges count how many times the jumper's left foot hits the floor in two minutes.",
+      "why": "Yes! The passage tells about three events. The summary tells about only two, so the speed event is the key detail that is missing."
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "id": "W14",
@@ -865,7 +865,7 @@ window.SETS = {
       "why": "Yes! A big part of the passage tells how the trees bloom sooner than they used to."
      },
      {
-      "t": "Tokyo sent 3,020 cherry trees to Washington in 1912.",
+      "t": "In 1912, Tokyo sent 3,020 cherry trees to Washington as a gift.",
       "why": "That is one detail. A main idea tells about a big part of the passage."
      },
      {
@@ -978,10 +978,6 @@ window.SETS = {
     "hint": "Read the idea in the question. Then read each sentence. Click the one that proves it the most.",
     "pieces": [
      {
-      "t": "In the wild, a cub stays with its mother for about 18 months.",
-      "why": "This tells how long a cub stays with its mother. It does not tell why climbing is important."
-     },
-     {
       "t": "She shows it where to find berries, acorns, and beetles.",
       "why": "This tells what a mother bear teaches about food. It does not tell why climbing is important."
      },
@@ -992,10 +988,14 @@ window.SETS = {
      {
       "t": "When danger threatens, a mother bear sends her cubs up a tree.",
       "why": "Yes! When danger comes, a cub gets safe by going up a tree. That is why a young bear needs to climb."
+     },
+     {
+      "t": "They cling there until she calls them down.",
+      "why": "This tells how long the cubs stay up in the tree. It does not tell why climbing is important."
      }
     ],
     "answer": [
-     3
+     2
     ]
    },
    {
@@ -1037,8 +1037,8 @@ window.SETS = {
      "q": "What conclusion can be drawn about Clover's behavior when she first came to the rescue center?",
      "choices": [
       {
-       "t": "She was ready to climb trees.",
-       "why": "The passage shows the opposite. When Clover came in, her paw was too sore for climbing."
+       "t": "She was hurt in a fall.",
+       "why": "The passage never says Clover fell. It says her paw was sore, but it never tells how she got hurt."
       },
       {
        "t": "She was afraid of people.",
@@ -1067,8 +1067,8 @@ window.SETS = {
        "why": "This tells how the cubs find food later on. It does not show how Clover acted when she came in."
       },
       {
-       "t": "\"If we protect these forests, bears will roam them for a long, long time.\"",
-       "why": "This is about the future of the bears. It does not show how Clover acted when she came in."
+       "t": "Then she joined three other orphaned cubs in a wooded enclosure.",
+       "why": "This tells about weeks later, when Clover met the other cubs. It does not show how she acted when she first came in."
       },
       {
        "t": "\"She huffed and hid in the back of her crate whenever anyone approached,\" Dr. Harlan said.",
@@ -1172,7 +1172,7 @@ window.SETS = {
       "why": "This is not true. The passage says chess began about 1,500 years ago."
      },
      {
-      "t": "Board games are fun for people of all ages.",
+      "t": "Board games are still fun for people of all ages.",
       "why": "This is too big. The passage is about chess, not about every board game."
      },
      {
@@ -1180,7 +1180,7 @@ window.SETS = {
       "why": "Yes! The first part tells how chess changed long ago. The second part tells about kids in tournaments today. This fits every part."
      },
      {
-      "t": "A player who touches a piece must move it.",
+      "t": "A player who touches one of her pieces must move it.",
       "why": "That is one detail. The main idea is what the whole passage is about."
      }
     ],
@@ -1615,26 +1615,26 @@ window.SETS = {
     "p": 1,
     "type": "mc",
     "skill": "Which sentence supports a conclusion",
-    "stem": "Which sentence from the passage **best** supports the conclusion that saving this turtle was an important success?",
+    "stem": "Which sentence from the passage **best** supports the conclusion that the turtle reached an important milestone in its recovery?",
     "choices": [
      {
       "t": "Soon another volunteer arrived to drive the turtle to a sea turtle hospital near Boston.",
-      "why": "This tells how the turtle got to the hospital. It does not prove that saving it was an important success."
-     },
-     {
-      "t": "Sadly, not every cold-stunned turtle survives.",
-      "why": "Yes! Some cold-stunned turtles do not make it. That makes saving this one an important success."
-     },
-     {
-      "t": "Cape Cod curls out into the ocean like a bent arm, and when the water cools in the fall, many turtles cannot find their way around it to warmer seas.",
-      "why": "This is true, but it tells why turtles get trapped. It does not prove that saving this one was an important success."
+      "why": "This tells how the turtle got to the hospital. It does not show the turtle doing anything new as it got well."
      },
      {
       "t": "Then she marked the spot and called the rescue hotline.",
-      "why": "This tells what Ellen did on the beach. It does not prove that saving the turtle was an important success."
+      "why": "This tells what Ellen did on the beach. It does not show a milestone in the turtle's recovery."
+     },
+     {
+      "t": "\"The first time it snapped up a piece of squid on its own, the whole staff cheered.\"",
+      "why": "Yes! This was the first time the turtle ate all on its own, and the whole staff cheered. That was an important milestone in its recovery."
+     },
+     {
+      "t": "In some years, scientists have counted more than 10,000 nests.",
+      "why": "This is true, but it tells about all Kemp's ridleys, not this one turtle. It is too big to prove a milestone in this turtle's recovery."
      }
     ],
-    "answer": 1
+    "answer": 2
    },
    {
     "id": "R05",
@@ -1647,10 +1647,6 @@ window.SETS = {
     "layout": "list",
     "pieces": [
      {
-      "t": "To give this one its best chance, the medical team placed it in a shallow tank of cool water.",
-      "why": "This tells where the team put the turtle. It does not tell why they warmed it slowly."
-     },
-     {
       "t": "Then they raised the temperature about 10 degrees each day.",
       "why": "This tells what the team did each day. It does not tell why they went slowly."
      },
@@ -1661,10 +1657,14 @@ window.SETS = {
      {
       "t": "Within a few days, the water had reached the middle 70s.",
       "why": "This tells how warm the water got. It does not tell why the team went slowly."
+     },
+     {
+      "t": "Tests revealed that the turtle also had pneumonia (noo-MOH-nyuh), an infection in the lungs, so Dr. Castillo prescribed medicine.",
+      "why": "This tells about the turtle's lung infection and its medicine. It does not tell why the team warmed it slowly."
      }
     ],
     "answer": [
-     2
+     1
     ]
    },
    {
@@ -1805,8 +1805,8 @@ window.SETS = {
     "stem": "Which sentence from the text **best** supports the conclusion that river drivers could keep their balance on spinning logs?",
     "choices": [
      {
-      "t": "Each journey was called a log drive.",
-      "why": "This tells the name of each trip. It does not show the drivers keeping their balance."
+      "t": "Today, young athletes learn to roll in ponds, rivers, and even swimming pools.",
+      "why": "This tells where young athletes practice today. It does not show the river drivers keeping their balance."
      },
      {
       "t": "The drivers' quick feet kept the log from hurling them into the frigid water.",
@@ -1836,12 +1836,12 @@ window.SETS = {
       "why": "This is not true. The passage says logrolling began with the river drivers."
      },
      {
-      "t": "Every sport takes strong legs and good balance.",
+      "t": "Every sport in the world today takes strong legs and good balance.",
       "why": "This is too big. The passage is about logrolling, not about every sport."
      },
      {
-      "t": "The skill river drivers needed is now a sport for kids.",
-      "why": "Yes! The passage tells how river drivers needed this skill on the log drives and how kids compete in it now. That fits the whole passage."
+      "t": "A skill from the old log drives lives on in a sport today.",
+      "why": "Yes! The first part tells about the river drivers' skill. The second part tells about birlers today. That fits the whole passage."
      },
      {
       "t": "Three judges watch every match at a tournament.",
@@ -1861,6 +1861,10 @@ window.SETS = {
     "layout": "list",
     "pieces": [
      {
+      "t": "Experienced birlers have advice for beginners: never take your eyes off the other birler's feet.",
+      "why": "This is advice for new birlers. It does not tell how Greta feels."
+     },
+     {
       "t": "At a summer tournament in Wisconsin, eleven-year-old Greta Lund stepped onto the log for her match.",
       "why": "This tells where Greta was and what she did first. It does not prove how she feels."
      },
@@ -1879,15 +1883,11 @@ window.SETS = {
      {
       "t": "\"That was awesome!\" she hollered to her coach as she paddled back to the dock.",
       "why": "Yes! Calling her fall awesome is a clue that Greta feels cheerful."
-     },
-     {
-      "t": "Then Greta climbed onto the log for the next fall.",
-      "why": "This tells what Greta did next. It does not prove she feels cheerful."
      }
     ],
     "answer": [
-     3,
-     4
+     4,
+     5
     ]
    },
    {
@@ -2322,6 +2322,10 @@ window.SETS = {
     "layout": "list",
     "pieces": [
      {
+      "t": "A manatee calf usually stays with its mother for up to two years.",
+      "why": "This tells how long a calf stays with its mother. It does not tell why manatees need warm springs."
+     },
+     {
       "t": "Manatees are mammals, so the calf drinks its mother's milk.",
       "why": "This tells why a calf drinks milk. It does not tell why manatees need warm springs."
      },
@@ -2332,14 +2336,10 @@ window.SETS = {
      {
       "t": "Manatees cannot survive long in water colder than 68 degrees Fahrenheit.",
       "why": "Yes! Manatees cannot live long in cold water. That is why they gather in warm springs when winter comes."
-     },
-     {
-      "t": "In winter, they gather in warm springs.",
-      "why": "This tells what manatees do in winter. It does not tell why they do it."
      }
     ],
     "answer": [
-     2
+     3
     ]
    },
    {
@@ -2391,8 +2391,8 @@ window.SETS = {
        "why": "The passage says she learned to eat lettuce later, after months of drinking from a bottle."
       },
       {
-       "t": "She was too sick to eat.",
-       "why": "The passage shows she could eat. Caretakers fed her formula from a bottle every three hours."
+       "t": "She was a few months old.",
+       "why": "The passage says Marigold had been born very recently. She was a newborn, not a few months old."
       }
      ],
      "answer": 0
@@ -2405,16 +2405,16 @@ window.SETS = {
        "why": "Yes! Marigold could not stay up in the water unless a person held her. Part B is your Detail. It proves your Part A answer."
       },
       {
-       "t": "\"We gave her the time she would have spent with her mother,\" Dr. Reed said.",
-       "why": "This tells about the years of care. It does not show how Marigold was when she arrived."
+       "t": "Gradually, she learned to munch on lettuce, because manatees are herbivores (animals that eat only plants).",
+       "why": "This tells what Marigold learned to eat later, after months of drinking from a bottle. It does not show how she was when she arrived."
       },
       {
        "t": "\"Watching her glide off with the other manatees was the moment we had worked toward for nearly three years,\" Dr. Reed said.",
        "why": "This tells about the day Marigold was set free, not the day she arrived."
       },
       {
-       "t": "\"Some orphans we raised years ago have been spotted with calves of their own,\" Dr. Reed said.",
-       "why": "This is about other orphans. It does not tell about Marigold when she arrived."
+       "t": "She weighed only 65 pounds, and part of her umbilical cord was still attached, so she had been born very recently.",
+       "why": "This tells that Marigold had been born very recently, so she was not a few months old. It does not show how she acted when she arrived."
       }
      ],
      "answer": 0
@@ -2511,12 +2511,12 @@ window.SETS = {
       "why": "This is not true. The passage says that Ding Darling designed the first stamp."
      },
      {
-      "t": "All wild animals need people to protect their homes.",
+      "t": "All wild animals still need people to protect their homes.",
       "why": "This is too big. The passage is about ducks and the wetlands they need, not about every wild animal."
      },
      {
-      "t": "A stamp created to save wetlands led to an art contest for kids.",
-      "why": "Yes! The first part tells how the Duck Stamp began. The second part tells about the contest kids enter today. That fits the whole passage."
+      "t": "The Duck Stamp still protects wetlands and inspires young artists.",
+      "why": "Yes! The first part tells how the stamp began to protect wetlands. The second part tells about the young artists who enter its contest today. That fits the whole passage."
      },
      {
       "t": "Hazel painted a wood duck for the Junior Duck Stamp contest.",
@@ -2972,8 +2972,8 @@ window.SETS = {
       "why": "This tells how Toola was when she was found. It does not show that what she did led to a new way of caring for pups."
      },
      {
-      "t": "A brain illness caused by a parasite gave her seizures, so she needed medicine twice a day and could never return to the ocean.",
-      "why": "This tells why Toola had to stay at the aquarium. It does not show that what she did led to a new way of caring for pups."
+      "t": "Many are brought to an aquarium on Monterey Bay, where experts work to save them.",
+      "why": "This is true, but it tells about rescued pups in general. It is too big. It does not show that what Toola did led to a new way of caring for pups."
      },
      {
       "t": "She adopted him and cared for him as if he were her own.",
@@ -3105,7 +3105,7 @@ window.SETS = {
      "q": "Which of these conclusions about the future of California's sea otters is supported by the passage?",
      "choices": [
       {
-       "t": "They will keep helping eelgrass grow back.",
+       "t": "Sea otters will keep the slough's eelgrass growing back.",
        "why": "Yes! Released otters eat crabs, and that lets eelgrass grow back. Otters that live free will keep doing that. Answer first. Then find the proof."
       },
       {
@@ -3127,12 +3127,12 @@ window.SETS = {
      "q": "Which sentence from the passage **best** supports your answer in part A?",
      "choices": [
       {
-       "t": "\"It can't dive, it can't catch food, and it can't even keep its fur clean enough to stay warm.\"",
-       "why": "This tells about a pup when it is found. It does not tell about the future."
+       "t": "When the aquarium opened in 1984, its workers raised orphaned pups by hand.",
+       "why": "This tells how pups were raised long ago. It does not tell about the future."
       },
       {
-       "t": "\"The pup watches everything she does, and it copies her.\"",
-       "why": "This tells how a pup learns. It does not show what otters do for the plants around them."
+       "t": "\"Each one can help the population keep growing.\"",
+       "why": "This says the otter population can keep growing. It does not prove that sea otters will stop being a threatened species."
       },
       {
        "t": "By eating crabs, the otters allowed eelgrass, an underwater plant where young fish hide, to recover.",
@@ -3140,7 +3140,7 @@ window.SETS = {
       },
       {
        "t": "Today about 3,000 of them live in California, and they are still listed as a threatened species.",
-       "why": "This tells how many sea otters live in California today. It does not show what otters do for the plants around them."
+       "why": "This tells how many sea otters live in California today. It does not prove they will disappear, and it does not tell what they will keep doing in the future."
       }
      ],
      "answer": 2
@@ -3155,20 +3155,20 @@ window.SETS = {
     "stem": "Which sentence from the text **best** supports the conclusion that kids are able to build cars that really race?",
     "choices": [
      {
-      "t": "One afternoon, Scott spotted several boys racing odd little contraptions down a steep slope.",
-      "why": "This shows the boys racing. It does not tell who built the cars."
+      "t": "Each July, more than 300 racers travel to Derby Downs for the world championship.",
+      "why": "This tells that many racers race today. It does not tell who built the cars."
      },
      {
       "t": "The boys had built the cars themselves out of wooden crates, soap boxes, and discarded wheels.",
       "why": "Yes! The boys built the cars with their own hands, and the cars really raced down the hill."
      },
      {
-      "t": "Scott thought the race would make a terrific story.",
-      "why": "This tells what Scott thought. It does not prove anything about what kids can build."
+      "t": "Electronic timers measure the gap between the cars to a thousandth of a second.",
+      "why": "This tells how the races are timed. It does not tell who built the cars."
      },
      {
-      "t": "The winner was Bob Turner, an 11-year-old boy from Muncie, Indiana.",
-      "why": "This is true, but it tells who won the race. It does not prove who built the car."
+      "t": "Yet kids are still racing cars with no engines.",
+      "why": "This is true, but it tells that kids race the cars. It does not prove that kids built them."
      }
     ],
     "answer": 1
@@ -3190,8 +3190,8 @@ window.SETS = {
       "why": "This idea is too big. The passage is about one race, not about kids everywhere."
      },
      {
-      "t": "A small 1933 hill race grew into a world championship for kids.",
-      "why": "Yes! The first part of the passage tells how the race began, and the second part tells what it is like today."
+      "t": "Racers still build their own cars and race them without engines.",
+      "why": "Yes! In 1933 and today, racers build their own cars, and gravity does all the work. That fits the whole passage."
      },
      {
       "t": "Racers trade wheels and switch lanes between their two runs.",
@@ -3211,10 +3211,6 @@ window.SETS = {
     "layout": "list",
     "pieces": [
      {
-      "t": "At the top of the slope, Lila Brooks, age 12, waited for her first run.",
-      "why": "This tells where Lila is and what she is waiting for. It does not prove how she feels."
-     },
-     {
       "t": "Her hands shook as she buckled her helmet.",
       "why": "Yes! Hands that shake are a clue that Lila is nervous. This sentence proves it by itself."
      },
@@ -3233,11 +3229,15 @@ window.SETS = {
      {
       "t": "Then the two cars rolled off the starting ramp.",
       "why": "This tells what the cars do when the race starts. It does not prove how Lila feels."
+     },
+     {
+      "t": "No one pushes the cars.",
+      "why": "This tells how the cars move down the track. It does not tell how Lila feels."
      }
     ],
     "answer": [
-     1,
-     3
+     0,
+     2
     ]
    },
    {
@@ -3640,8 +3640,8 @@ window.SETS = {
     "stem": "Which sentence from the passage **best** supports the conclusion that catching a live fish was a big step forward for Nalu?",
     "choices": [
      {
-      "t": "Within a few weeks, she had enough strength to gulp down whole herring tossed into her pool.",
-      "why": "This shows Nalu eating fish that were tossed to her. It does not show her catching a live fish."
+      "t": "To prepare Nalu, the staff began releasing live fish into her pool.",
+      "why": "This tells what the staff did to get Nalu ready. It does not show what Nalu did or why it mattered."
      },
      {
       "t": "Then a research ship transported her back across the Pacific to Midway Atoll.",
@@ -3652,8 +3652,8 @@ window.SETS = {
       "why": "Yes! Nalu had never caught her own food before. Catching a meal by herself meant she was getting ready to live on her own. That is a big step forward."
      },
      {
-      "t": "By July, after ten months of care, Nalu weighed about 180 pounds, three times as much as when she arrived.",
-      "why": "This is true, but it is about her weight. It does not prove that catching a fish was a big step forward."
+      "t": "Yet after decades of decline, their population has been gradually rising since 2013.",
+      "why": "This is true, but it is about all monk seals, not Nalu. It is too big to prove that catching a fish was a big step forward for her."
      }
     ],
     "answer": 2
@@ -3827,20 +3827,20 @@ window.SETS = {
     "stem": "Which sentence from the text **best** supports the conclusion that even a young child can win a hard national contest?",
     "choices": [
      {
-      "t": "The idea came from the Courier-Journal, a newspaper in Louisville, Kentucky.",
-      "why": "This tells where the idea for the bee came from. It does not show what a child was able to do."
+      "t": "During the final rounds, Anika Rao, age 13, sat in a row of chairs on the stage.",
+      "why": "This tells that a young speller made it to the final rounds. It does not show that she won."
      },
      {
       "t": "An 11-year-old boy from Louisville named Frank Neuhauser won by spelling gladiolus correctly.",
       "why": "Yes! Frank was only 11, and he won the whole national contest. That proves a young child can do it."
      },
      {
-      "t": "More than two million schoolchildren entered spelling contests in their own communities.",
-      "why": "This is true, but it does not prove a young child can win. It tells how many children tried."
+      "t": "The champion takes home the Scripps Cup trophy and a substantial cash prize.",
+      "why": "This is true, but it tells what the champion wins. It does not tell how old the champion is."
      },
      {
-      "t": "During their visit, the nine finalists met President Calvin Coolidge.",
-      "why": "This tells who the spellers met. It does not show what a child was able to do."
+      "t": "The competitor who spells the most words correctly wins.",
+      "why": "This tells how a spell-off is won. It does not show that a young child can win."
      }
     ],
     "answer": 1
